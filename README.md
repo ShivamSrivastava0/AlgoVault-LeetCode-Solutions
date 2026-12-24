@@ -12,6 +12,7 @@ Optimized LeetCode solutions organized by algorithmic patterns, data structures,
 | [0011-container-with-most-water](https://github.com/ShivamSrivastava0/AlgoVault-LeetCode-Solutions/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/ShivamSrivastava0/AlgoVault-LeetCode-Solutions/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/ShivamSrivastava0/AlgoVault-LeetCode-Solutions/tree/master/0016-3sum-closest) |
+| [0018-4sum](https://github.com/ShivamSrivastava0/AlgoVault-LeetCode-Solutions/tree/master/0018-4sum) |
 | [0031-next-permutation](https://github.com/ShivamSrivastava0/AlgoVault-LeetCode-Solutions/tree/master/0031-next-permutation) |
 | [0042-trapping-rain-water](https://github.com/ShivamSrivastava0/AlgoVault-LeetCode-Solutions/tree/master/0042-trapping-rain-water) |
 | [0048-rotate-image](https://github.com/ShivamSrivastava0/AlgoVault-LeetCode-Solutions/tree/master/0048-rotate-image) |
@@ -154,6 +155,7 @@ Optimized LeetCode solutions organized by algorithmic patterns, data structures,
 | [0011-container-with-most-water](https://github.com/ShivamSrivastava0/AlgoVault-LeetCode-Solutions/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/ShivamSrivastava0/AlgoVault-LeetCode-Solutions/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/ShivamSrivastava0/AlgoVault-LeetCode-Solutions/tree/master/0016-3sum-closest) |
+| [0018-4sum](https://github.com/ShivamSrivastava0/AlgoVault-LeetCode-Solutions/tree/master/0018-4sum) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/ShivamSrivastava0/AlgoVault-LeetCode-Solutions/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/ShivamSrivastava0/AlgoVault-LeetCode-Solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0031-next-permutation](https://github.com/ShivamSrivastava0/AlgoVault-LeetCode-Solutions/tree/master/0031-next-permutation) |
@@ -269,6 +271,7 @@ Optimized LeetCode solutions organized by algorithmic patterns, data structures,
 | ------- |
 | [0015-3sum](https://github.com/ShivamSrivastava0/AlgoVault-LeetCode-Solutions/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/ShivamSrivastava0/AlgoVault-LeetCode-Solutions/tree/master/0016-3sum-closest) |
+| [0018-4sum](https://github.com/ShivamSrivastava0/AlgoVault-LeetCode-Solutions/tree/master/0018-4sum) |
 | [0049-group-anagrams](https://github.com/ShivamSrivastava0/AlgoVault-LeetCode-Solutions/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/ShivamSrivastava0/AlgoVault-LeetCode-Solutions/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/ShivamSrivastava0/AlgoVault-LeetCode-Solutions/tree/master/0169-majority-element) |
