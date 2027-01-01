@@ -280,6 +280,7 @@ Optimized LeetCode solutions organized by algorithmic patterns, data structures,
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/ShivamSrivastava0/AlgoVault-LeetCode-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/ShivamSrivastava0/AlgoVault-LeetCode-Solutions/tree/master/0209-minimum-size-subarray-sum) |
+| [0278-first-bad-version](https://github.com/ShivamSrivastava0/AlgoVault-LeetCode-Solutions/tree/master/0278-first-bad-version) |
 | [1268-search-suggestions-system](https://github.com/ShivamSrivastava0/AlgoVault-LeetCode-Solutions/tree/master/1268-search-suggestions-system) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/ShivamSrivastava0/AlgoVault-LeetCode-Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/ShivamSrivastava0/AlgoVault-LeetCode-Solutions/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -611,4 +612,8 @@ Optimized LeetCode solutions organized by algorithmic patterns, data structures,
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/ShivamSrivastava0/AlgoVault-LeetCode-Solutions/tree/master/0075-sort-colors) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/ShivamSrivastava0/AlgoVault-LeetCode-Solutions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
